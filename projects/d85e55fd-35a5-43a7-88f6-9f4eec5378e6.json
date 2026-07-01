@@ -1,0 +1,11 @@
+{
+  "id": "d85e55fd-35a5-43a7-88f6-9f4eec5378e6",
+  "name": "/home/ubuntu",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/ubuntu"
+      }
+    ]
+  }
+}
